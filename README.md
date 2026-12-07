@@ -1,4 +1,4 @@
-# Crolinga — Offline E-Reader Dictionaries (Kindle, Kobo & StarDict)
+# Crolinga: Offline E-Reader Dictionaries (Kindle, Kobo & StarDict)
 
 [![Website](https://img.shields.io/badge/Website-crolinga.com-F3AC10?style=flat-square)](https://crolinga.com)
 [![Kindle](https://img.shields.io/badge/Kindle-.MOBI%20Lookup-0B1528?style=flat-square)](guides/kindle-usb-installation.md)
